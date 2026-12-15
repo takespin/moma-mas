@@ -1,1 +1,11 @@
 # moma-mas
+
+## Introduction
+- In this repository `moma-mas`, we share the resources we developed to complete our publication entiteld `Chemical-Shift Tensor Determination by MAS of Magnetically Oriented Microcrystals` that will soon appear (as of 2026 Dec) in Journal of Magnetic Resonance.
+- The DOI number and the page/volume numbers will be announed as soon as they have been assigned to the paper.
+- The relevant resources include: (i) CAD data for 3D printed structures we designed, (ii) source codes we wrote for data processing in the work.
+- Please note that the resources accessible in this repository may be used and modified freely, but **at your own risk**. We do not take any responsibility for potential accident/injusy, damage to your equipment that might be caused by using the resources.
+
+## Contents
+
+
