@@ -1,3 +1,6 @@
+# Local only (Takeda's computer)
+local-work/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
