@@ -1,4 +1,5 @@
 # moma-mas
+Author: Kazuyuki Takeda @ Division of Chemistry, Graduate School of Science, Kyoto University, Japan
 
 ## Introduction
 - In this repository `moma-mas`, we share the resources we developed to complete our publication entiteld `Chemical-Shift Tensor Determination by MAS of Magnetically Oriented Microcrystals` that will soon appear (as of 2026 Dec) in Journal of Magnetic Resonance.
@@ -10,4 +11,4 @@
 
 ### [CAD](./cad/cad.md)
 
-### [codes]
+### [codes](./code/code.md)
