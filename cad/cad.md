@@ -14,4 +14,8 @@ Back to [top](../README.md)
 <img src="./IMG_2849-reduced.jpeg" alt="topview" width="300px">
 
 ---
-[turntable](./turntable.stl)
+
+- [base](./base.stl)
+- [turntable](./turntable.stl)
+- [mold holder](./mold-holder.stl)
+- [UV LED holder](./led-holder.stl)
