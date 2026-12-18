@@ -14,5 +14,4 @@ Back to [top](../README.md)
 <img src="./IMG_2849-reduced.jpeg" alt="topview" width="300px">
 
 ---
-
-![](./turntable.jpeg)
+[turntable](./turntable.stl)
