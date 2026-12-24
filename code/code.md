@@ -110,12 +110,19 @@ finished(Ｔ▽Ｔ): 20/20 final fitted pairs, output directory: complex_fit_out
 
 - In the following similarity test, we analyze the complex spinning sidebands of the orders ranging from -3 to 3, in which case `SB3_intensity.csv` and `SB3_phase.csv` will be analyzed.
 
+---
+
 ### similarity test
 
-`main`
+- In directory `similarity-test` included are the source codes, `main.py` and `Numba.py`, for the similarity test and three separate data set of the complex spinning sidebands generated according to the procedured described in the above section.
+- The three data were actually used to produce in our publised paper for determining the Euler angles connecting the PAS of the 13C chemical shift tensor at the carboxyl site and the crystallographic axis system of L-alanine.
+- Each data is associated with a pair of files that contains the intensity and the phase.
+- $(\theta, \phi)=(30^{\circ},20^{\circ})$: `SB3_intensity_su-1.csv`, `SB3_phase_su-1.csv`
+- $(\theta, \phi)=(45^{\circ},30^{\circ})$: `SB3_intensity_su-2.csv`, `SB3_phase_su-2.csv`
+- $(\theta, \phi)=(90^{\circ},90^{\circ})$: `SB3_intensity_su-3.csv`, `SB3_phase_su-3.csv`
 
 
-##### implementation example
+#### implementation example
 ```
 python3 main.py 
  Multi-experiment NMR orientation search (～￣▽￣)～
