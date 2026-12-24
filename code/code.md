@@ -113,3 +113,96 @@ finished(Ｔ▽Ｔ): 20/20 final fitted pairs, output directory: complex_fit_out
 ### similarity test
 
 `main`
+
+
+##### implementation example
+```
+python3 main.py 
+ Multi-experiment NMR orientation search (～￣▽￣)～
+Euler convention: active ZYZ, R=Rz(alpha)@Ry(beta)@Rz(gamma), action order gamma->beta->alpha
+  experiment_su-1: initial (phi,theta)=(20.000, 30.000) deg, MAS=1000.0 Hz
+  experiment_su-2: initial (phi,theta)=(30.000, 45.000) deg, MAS=1000.0 Hz
+  experiment_su-3: initial (phi,theta)=(90.000, 90.000) deg, MAS=1000.0 Hz
+
+[Stage 1] comprehensive search (only once!)
+  PC orientations: raw=737,100 -> unique=45,306
+  best combined similarity = 0.905744180358
+
+[Adaptive cycle 1/100]
+  PC : combined=0.911733172677, move=(2.0000, 0.5000, 0.0000) deg, half=(4.0000, 2.0000, 4.0000), step=(0.5000, 0.5000, 0.5000), central=False, central_streak=0/2, shrunk=False, stable_streak=0/2
+  CR : combined=0.928066843416, max_move=(1.0000, 3.0000, 2.0000) deg, half=(5.0000, 5.0000, 5.0000), step=(1.0000, 1.0000, 1.0000), central=False, central_streak=0/2, shrunk=False, stable_streak=0/2
+
+[Adaptive cycle 2/100]
+  PC : combined=0.929474112322, move=(-1.0000, 0.0000, 0.0000) deg, half=(4.0000, 2.0000, 4.0000), step=(0.5000, 0.5000, 0.5000), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+  CR : combined=0.929707781774, max_move=(0.0000, 1.0000, 1.0000) deg, half=(5.0000, 5.0000, 5.0000), step=(1.0000, 1.0000, 1.0000), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+
+[Adaptive cycle 3/100]
+  PC : combined=0.929869357038, move=(-0.5000, 0.0000, 0.0000) deg, half=(2.0000, 1.0000, 2.0000), step=(0.2500, 0.2500, 0.2500), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+  CR : combined=0.929960879109, max_move=(1.0000, 0.0000, 1.0000) deg, half=(2.5000, 2.5000, 2.5000), step=(0.5000, 0.5000, 0.5000), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+
+[Adaptive cycle 4/100]
+  PC : combined=0.930012403635, move=(0.0000, 0.0000, -0.2500) deg, half=(2.0000, 1.0000, 2.0000), step=(0.2500, 0.2500, 0.2500), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+  CR : combined=0.930417701067, max_move=(0.5000, 0.5000, 0.5000) deg, half=(2.5000, 2.5000, 2.5000), step=(0.5000, 0.5000, 0.5000), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+
+[Adaptive cycle 5/100]
+  PC : combined=0.930443880350, move=(0.2500, 0.0000, 0.0000) deg, half=(1.0000, 0.5000, 1.0000), step=(0.1250, 0.1250, 0.1250), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+  CR : combined=0.930443880350, max_move=(0.0000, 0.0000, 0.0000) deg, half=(1.2500, 1.2500, 1.2500), step=(0.2500, 0.2500, 0.2500), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+
+[Adaptive cycle 6/100]
+  PC : combined=0.930456360967, move=(-0.1250, 0.0000, 0.0000) deg, half=(1.0000, 0.5000, 1.0000), step=(0.1250, 0.1250, 0.1250), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+  CR : combined=0.930513467821, max_move=(0.2500, 0.2500, 0.0000) deg, half=(1.2500, 1.2500, 1.2500), step=(0.2500, 0.2500, 0.2500), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+
+[Adaptive cycle 7/100]
+  PC : combined=0.930525376486, move=(0.1250, 0.0000, 0.0000) deg, half=(0.5000, 0.2500, 0.5000), step=(0.0625, 0.0625, 0.0625), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+  CR : combined=0.930530181230, max_move=(0.0000, 0.2500, 0.0000) deg, half=(0.6250, 0.6250, 0.6250), step=(0.1250, 0.1250, 0.1250), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+
+[Adaptive cycle 8/100]
+  PC : combined=0.930530181230, move=(0.0000, 0.0000, 0.0000) deg, half=(0.5000, 0.2500, 0.5000), step=(0.0625, 0.0625, 0.0625), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+  CR : combined=0.930542411156, max_move=(0.1250, 0.1250, 0.1250) deg, half=(0.6250, 0.6250, 0.6250), step=(0.1250, 0.1250, 0.1250), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+
+[Adaptive cycle 9/100]
+  PC : combined=0.930542411156, move=(0.0000, 0.0000, 0.0000) deg, half=(0.2500, 0.1250, 0.2500), step=(0.0312, 0.0312, 0.0312), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+  CR : combined=0.930542411156, max_move=(0.0000, 0.0000, 0.0000) deg, half=(0.5000, 0.5000, 0.5000), step=(0.1000, 0.1000, 0.1000), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+
+[Adaptive cycle 10/100]
+  PC : combined=0.930543074586, move=(-0.0312, 0.0000, 0.0312) deg, half=(0.2500, 0.1250, 0.2500), step=(0.0312, 0.0312, 0.0312), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+  CR : combined=0.930544857248, max_move=(0.0651, 0.0257, 0.1000) deg, half=(0.5000, 0.5000, 0.5000), step=(0.1000, 0.1000, 0.1000), central=True, central_streak=0/2, shrunk=False, stable_streak=1/2
+
+[Adaptive cycle 11/100]
+  PC : combined=0.930544857248, move=(0.0000, 0.0000, 0.0000) deg, half=(0.1250, 0.0625, 0.1250), step=(0.0156, 0.0156, 0.0156), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+  CR : combined=0.930544857248, max_move=(0.0000, 0.0000, 0.0000) deg, half=(0.5000, 0.5000, 0.5000), step=(0.1000, 0.1000, 0.1000), central=True, central_streak=0/2, shrunk=False, stable_streak=2/2
+
+[Adaptive cycle 12/100]
+  PC : combined=0.930545004145, move=(-0.0156, 0.0000, 0.0000) deg, half=(0.1250, 0.0625, 0.1250), step=(0.0156, 0.0156, 0.0156), central=True, central_streak=1/2, shrunk=False, stable_streak=0/2
+  CR : combined=0.930545004145, max_move=(0.0000, 0.0000, 0.0000) deg, half=(0.5000, 0.5000, 0.5000), step=(0.1000, 0.1000, 0.1000), central=True, central_streak=0/2, shrunk=False, stable_streak=3/2
+
+[Adaptive cycle 13/100]
+  PC : combined=0.930545004145, move=(0.0000, 0.0000, 0.0000) deg, half=(0.0800, 0.0400, 0.0800), step=(0.0100, 0.0100, 0.0100), central=True, central_streak=0/2, shrunk=True, stable_streak=0/2
+  CR : combined=0.930545004145, max_move=(0.0000, 0.0000, 0.0000) deg, half=(0.5000, 0.5000, 0.5000), step=(0.1000, 0.1000, 0.1000), central=True, central_streak=0/2, shrunk=False, stable_streak=4/2
+
+[Adaptive cycle 14/100]
+  PC : combined=0.930545148021, move=(0.0069, 0.0000, -0.0113) deg, half=(0.0800, 0.0400, 0.0800), step=(0.0100, 0.0100, 0.0100), central=True, central_streak=0/2, shrunk=False, stable_streak=0/2
+  CR : combined=0.930545148021, max_move=(0.0000, 0.0000, 0.0000) deg, half=(0.5000, 0.5000, 0.5000), step=(0.1000, 0.1000, 0.1000), central=True, central_streak=0/2, shrunk=False, stable_streak=5/2
+
+[Adaptive cycle 15/100]
+  PC : combined=0.930545148021, move=(0.0000, 0.0000, 0.0000) deg, half=(0.0800, 0.0400, 0.0800), step=(0.0100, 0.0100, 0.0100), central=True, central_streak=0/2, shrunk=False, stable_streak=1/2
+  CR : combined=0.930545148021, max_move=(0.0000, 0.0000, 0.0000) deg, half=(0.5000, 0.5000, 0.5000), step=(0.1000, 0.1000, 0.1000), central=True, central_streak=0/2, shrunk=False, stable_streak=6/2
+
+[Adaptive cycle 16/100]
+  PC : combined=0.930545148021, move=(0.0000, 0.0000, 0.0000) deg, half=(0.0800, 0.0400, 0.0800), step=(0.0100, 0.0100, 0.0100), central=True, central_streak=0/2, shrunk=False, stable_streak=2/2
+  CR : combined=0.930545148021, max_move=(0.0000, 0.0000, 0.0000) deg, half=(0.5000, 0.5000, 0.5000), step=(0.1000, 0.1000, 0.1000), central=True, central_streak=0/2, shrunk=False, stable_streak=7/2
+  All adaptive angle blocks converged at the minimum resolution.
+
+=== Final best result ===
+Fitted PC Euler      = (52.710000, 86.500000, 167.770000) deg
+
+Fixed CSA: eta=0.790000, zeta=-70.380000 ppm
+combined similarity = 0.930545148021
+adaptive cycles = 16
+  experiment_su-1: similarity=0.910985448132, (phi,theta)=(16.696275, 32.315442) deg, CR Euler=(alpha,beta,gamma)=(0.000000, 120.800000, 100.300000) deg, gamma_offset=141.900000 deg, phase correction=-139.175648 deg
+  experiment_su-2: similarity=0.922274366075, (phi,theta)=(29.374059, 43.551078) deg, CR Euler=(alpha,beta,gamma)=(0.000000, 126.900000, 115.000000) deg, gamma_offset=286.900000 deg, phase correction=-125.685663 deg
+  experiment_su-3: similarity=0.958375629854, (phi,theta)=(86.598837, 88.502641) deg, CR Euler=(alpha,beta,gamma)=(0.000000, 93.400000, 178.500000) deg, gamma_offset=95.500000 deg, phase correction=-132.681629 deg
+
+Result TXT saved: /Users/takeda/repos/GitHub/moma-mas/code/similarity-test/result.txt
+
+```
