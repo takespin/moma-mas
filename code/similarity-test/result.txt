@@ -1,0 +1,9 @@
+=== Final best result ===
+Fitted PC Euler      = (52.710000, 86.500000, 167.770000) deg
+
+Fixed CSA: eta=0.790000, zeta=-70.380000 ppm
+combined similarity = 0.930545148021
+adaptive cycles = 16
+  experiment_su-1: similarity=0.910985448132, (phi,theta)=(16.696275, 32.315442) deg, CR Euler=(alpha,beta,gamma)=(0.000000, 120.800000, 100.300000) deg, gamma_offset=141.900000 deg, phase correction=-139.175648 deg
+  experiment_su-2: similarity=0.922274366075, (phi,theta)=(29.374059, 43.551078) deg, CR Euler=(alpha,beta,gamma)=(0.000000, 126.900000, 115.000000) deg, gamma_offset=286.900000 deg, phase correction=-125.685663 deg
+  experiment_su-3: similarity=0.958375629854, (phi,theta)=(86.598837, 88.502641) deg, CR Euler=(alpha,beta,gamma)=(0.000000, 93.400000, 178.500000) deg, gamma_offset=95.500000 deg, phase correction=-132.681629 deg
