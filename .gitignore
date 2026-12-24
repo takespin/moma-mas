@@ -1,6 +1,8 @@
 # Local only (Takeda's computer)
 local-work/
 complex_voigt_fit_output/
+complex_fit_output/
+venv/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
